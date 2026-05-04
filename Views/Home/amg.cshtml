@@ -1,0 +1,184 @@
+@{
+    ViewData["Title"] = "AMG GT  — Hiệu suất";
+}
+
+<!-- Hero Section: Asymmetric Split with Bold Typography -->
+<div style="display:grid;grid-template-columns:58% 42%;min-height:calc(100vh - 64px);position:relative;overflow:hidden;">
+    <div style="position:relative;overflow:hidden;background:var(--foreground);">
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1400&q=80"
+             alt="Mercedes-AMG GT" loading="eager"
+             style="width:120%;height:120%;object-fit:cover;transform:scale(1.1);transition:transform 8s ease-out;"
+             onload="this.style.transform='scale(1)'">
+        <div style="position:absolute;inset:0;background:linear-gradient(45deg,rgba(0,0,0,0.5) 0%,rgba(0,0,0,0.1) 100%);"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:5rem 4rem;">
+            <span class="label-mono" style="color:rgba(255,255,255,0.5);display:block;margin-bottom:1rem;">Hiệu suất cao</span>
+            <h1 class="font-display" style="font-size:clamp(3rem,8vw,7rem);color:#fff;line-height:0.95;font-weight:700;">
+                AMG GT
+            </h1>
+            <p class="font-display" style="font-size:clamp(1.2rem,2.5vw,1.8rem);color:rgba(255,255,255,0.6);font-style:italic;margin-top:1rem;">
+                Tinh hoa đường đua, thiết kế táo bạo
+            </p>
+        </div>
+    </div>
+    <div style="padding:4rem;display:flex;flex-direction:column;justify-content:center;background:var(--background);">
+        <div class="animate-fade-in-up">
+            <div style="display:flex;align-items:center;gap:1rem;margin-bottom:3rem;">
+                <div class="deco-square"></div>
+                <span class="label-mono">Động cơ AMG</span>
+            </div>
+            <p style="font-size:1.125rem;line-height:1.8;color:var(--muted-foreground);margin-bottom:3rem;max-width:440px;">
+                Mercedes-AMG GT là minh chứng cho triết lý 'One Man, One Engine'. Mỗi chiếc AMG GT được lắp ráp bởi một kỹ sư duy nhất, đảm bảo chất lượng và hiệu suất tối đa. Đây là chiếc xe dành cho những ai khao khát tốc độ và sự khác biệt.
+            </p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:3rem;max-width:400px;">
+                <div>
+                    <span class="font-display" style="font-size:2.5rem;font-weight:700;display:block;">577</span>
+                    <span class="label-mono">Mã lực</span>
+                </div>
+                <div>
+                    <span class="font-display" style="font-size:2.5rem;font-weight:700;display:block;">3.2s</span>
+                    <span class="label-mono">0&ndash;100 km/h</span>
+                </div>
+            </div>
+            <div style="margin-bottom:2.5rem;">
+                <span class="label-mono" style="display:block;margin-bottom:0.5rem;">Giá từ</span>
+                <span class="font-display" style="font-size:2.8rem;font-weight:700;letter-spacing:-0.02em;">11.500.000.000</span>
+                <span style="font-size:1.125rem;color:var(--muted-foreground);"> VNĐ</span>
+            </div>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+                <button class="btn-mono" onclick="alert('Tính năng Mua xe đang được phát triển!')">
+                    Mua xe →
+                </button>
+                <a href="#specs-amg" class="btn-mono-outline">Thông số chi tiết</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Key Highlights -->
+<section class="section-mono" style="background:var(--muted);">
+    <div class="container-mono">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:4rem;">
+            <div class="deco-square"></div>
+            <span class="label-mono">Điểm nổi bật</span>
+        </div>
+        <div class="grid-responsive-3" style="gap:2rem;">
+            <div class="card-mono" style="background:var(--background);">
+                <i class="bi bi-lightning-charge" style="font-size:2.5rem;margin-bottom:1.5rem;display:block;"></i>
+                <h4 class="font-display text-xl" style="margin-bottom:0.75rem;">V8 Biturbo 4.0L</h4>
+                <p style="font-size:0.875rem;color:var(--muted-foreground);line-height:1.625;">Động cơ V8 4.0L Biturbo cho công suất 577 mã lực và mô-men xoắn 800 Nm.</p>
+            </div>
+            <div class="card-mono" style="background:var(--background);">
+                <i class="bi bi-gear-wide-connected" style="font-size:2.5rem;margin-bottom:1.5rem;display:block;"></i>
+                <h4 class="font-display text-xl" style="margin-bottom:0.75rem;">AMG SPEEDSHIFT DCT</h4>
+                <p style="font-size:0.875rem;color:var(--muted-foreground);line-height:1.625;">Hộp số ly hợp kép 7 cấp cho phép sang số nhanh gấp 3 lần thông thường.</p>
+            </div>
+            <div class="card-mono" style="background:var(--background);">
+                <i class="bi bi-award" style="font-size:2.5rem;margin-bottom:1.5rem;display:block;"></i>
+                <h4 class="font-display text-xl" style="margin-bottom:0.75rem;">One Man, One Engine</h4>
+                <p style="font-size:0.875rem;color:var(--muted-foreground);line-height:1.625;">Mỗi động cơ được lắp ráp bởi một kỹ sư AMG duy nhất.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section class="section-mono">
+    <div class="container-mono">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:4rem;">
+            <div class="deco-square"></div>
+            <span class="label-mono">Thư viện hình ảnh</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;">
+            <div style="grid-column:span 8;">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&q=80"
+                     alt="AMG GT Front" loading="lazy"
+                     style="width:100%;height:100%;object-fit:cover;border:1px solid var(--foreground);filter:grayscale(100%);transition:filter 0.5s,transform 0.5s;"
+                     onmouseover="this.style.filter='grayscale(0%)';this.style.transform='scale(1.01)'"
+                     onmouseout="this.style.filter='grayscale(100%)';this.style.transform='scale(1)'">
+            </div>
+            <div style="grid-column:span 4; display:flex;flex-direction:column;gap:1rem;">
+                <img src="https://images.unsplash.com/photo-1503376763036-066120622c74?w=600&q=80"
+                     alt="AMG GT Side" loading="lazy"
+                     style="width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--foreground);filter:grayscale(100%);transition:filter 0.5s,transform 0.5s;"
+                     onmouseover="this.style.filter='grayscale(0%)';this.style.transform='scale(1.02)'"
+                     onmouseout="this.style.filter='grayscale(100%)';this.style.transform='scale(1)'">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80"
+                     alt="AMG GT Interior" loading="lazy"
+                     style="width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--foreground);filter:grayscale(100%);transition:filter 0.5s,transform 0.5s;"
+                     onmouseover="this.style.filter='grayscale(0%)';this.style.transform='scale(1.02)'"
+                     onmouseout="this.style.filter='grayscale(100%)';this.style.transform='scale(1)'">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Specs Table -->
+<section id="specs-amg" class="section-mono" style="background:var(--foreground);color:var(--background);">
+    <div class="container-mono">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:4rem;">
+            <div class="deco-square" style="border-color:var(--background);"></div>
+            <span class="label-mono" style="color:rgba(255,255,255,0.5);">Thông số kỹ thuật</span>
+        </div>
+        <div class="grid-responsive-2" style="gap:0;">
+            <table style="width:100%;border-collapse:collapse;">
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);width:45%;">Động cơ</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">4.0L V8 Biturbo</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Công suất</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">577 mã lực</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Mô-men xoắn</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">800 Nm</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Tăng tốc 0-100</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">3.2 giây</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Tốc độ tối đa</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">315 km/h</td>
+                </tr>
+            </table>
+            <table style="width:100%;border-collapse:collapse;">
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);width:45%;">Hộp số</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">AMG SPEEDSHIFT DCT 7 cấp</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Dẫn động</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">AMG 4MATIC+</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Tiêu thụ nhiên liệu</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">12.5 L/100km</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Kích thước</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">4.728 x 1.984 x 1.354 mm</td>
+                </tr>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                    <td style="padding:1.5rem 0;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.5);">Trọng lượng</td>
+                    <td style="padding:1.5rem 0;font-size:1rem;font-weight:500;">1.620 kg</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:6rem 0;text-align:center;background:var(--background);">
+    <div class="container-mono">
+        <h2 class="font-display" style="font-size:clamp(2rem,5vw,4rem);margin-bottom:1.5rem;font-weight:700;">Trải nghiệm AMG GT</h2>
+        <p style="font-size:1.125rem;color:var(--muted-foreground);max-width:520px;margin:0 auto 2.5rem;line-height:1.625;">
+            Đặt lịch lái thử ngay hôm nay và cảm nhận sức mạnh đích thực.
+        </p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+            <a href="#" class="btn-mono">Đặt lịch lái thử →</a>
+            <a href="/" class="btn-mono-outline">← Quay lại trang chủ</a>
+        </div>
+    </div>
+</section>
+

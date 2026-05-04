@@ -1,0 +1,108 @@
+@{
+    ViewData["Title"] = "C 300";
+}
+
+<!-- Hero Section -->
+<section class="section-mono" style="padding-bottom: 0;">
+    <div class="container-mono">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+            <div class="deco-square"></div>
+            <span class="label-mono">Sedan hạng sang</span>
+        </div>
+        <h1 class="font-display tracking-tight" style="font-size: clamp(3rem, 8vw, 7rem); font-weight: 700; margin-bottom: 1rem;">C 300</h1>
+        <p class="text-lg" style="color: var(--muted-foreground); max-width: 600px; line-height: 1.625; margin-bottom: 2rem;">
+            Sang trọng đương đại, hiệu suất tinh tế. Biểu tượng của phân khúc sedan hạng sang cỡ trung.
+        </p>
+    </div>
+</section>
+
+<!-- Hero Image -->
+<div class="container-mono" style="margin-bottom: 4rem;">
+    <div style="overflow: hidden; border: 2px solid var(--foreground);">
+        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1400&q=80"
+             alt="Mercedes-Benz C 300"
+             style="width: 100%; height: auto; aspect-ratio: 21/9; object-fit: cover; filter: grayscale(100%); display: block;"
+             onmouseover="this.style.filter='grayscale(0%)'; this.style.transform='scale(1.02)'; this.style.transition='all 0.6s ease';"
+             onmouseout="this.style.filter='grayscale(100%)'; this.style.transform='scale(1)';">
+    </div>
+</div>
+
+<!-- Info & Price -->
+<section class="section-mono" style="padding-top: 0;">
+    <div class="container-mono">
+        <div class="grid-responsive-2" style="gap: 4rem; align-items: start;">
+            <!-- Left: Description -->
+            <div>
+                <h2 class="font-display text-3xl tracking-tight" style="margin-bottom: 1.5rem;">Mercedes-Benz C 300</h2>
+                <p style="font-size: 1rem; line-height: 1.75; color: var(--muted-foreground); margin-bottom: 2rem;">
+                    Với thiết kế thanh lịch, công nghệ tiên tiến và hiệu suất vượt trội, C 300 mang đến trải nghiệm lái hoàn hảo cho những người yêu thích sự tinh tế.
+                </p>
+                <p style="font-size: 1rem; line-height: 1.75; color: var(--muted-foreground); margin-bottom: 2rem;">
+                    Động cơ 2.0L I4 Turbocharged cho công suất 255 mã lực, kết hợp hộp số 9G-TRONIC 9 cấp mượt mà, đảm bảo sự cân bằng tuyệt vời giữa hiệu suất và tiết kiệm nhiên liệu.
+                </p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="#specs" class="btn-mono">Xem thông số →</a>
+                    <a href="/Home/Login" class="btn-mono-outline">Đăng nhập để mua</a>
+                </div>
+            </div>
+
+            <!-- Right: Price Card -->
+            <div class="card-mono" style="border: 2px solid var(--foreground); position: sticky; top: 100px;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <div class="deco-square"></div>
+                    <span class="label-mono">Giá bán chính hãng</span>
+                </div>
+                <div class="font-display text-4xl tracking-tight" style="margin-bottom: 0.5rem;">1.899.000.000</div>
+                <div style="font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-foreground); margin-bottom: 2rem;">VNĐ</div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem; font-size: 0.875rem; color: var(--muted-foreground);">
+                    <div style="display: flex; justify-content: space-between; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-light);">
+                        <span>Thuế VAT (10%)</span>
+                        <span>Đã bao gồm</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-light);">
+                        <span>Bảo hành</span>
+                        <span>3 năm</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-light);">
+                        <span>Bảo dưỡng</span>
+                        <span>10.000 km / lần</span>
+                    </div>
+                </div>
+
+                <a href="#" class="btn-mono" style="width: 100%; justify-content: center; margin-bottom: 1rem;">
+                    <i class="bi bi-cart3" style="margin-right: 0.5rem;"></i> Mua ngay
+                </a>
+                <a href="/" class="btn-mono-ghost" style="width: 100%; justify-content: center;">
+                    ← Quay lại trang chủ
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section Divider -->
+<div class="container-mono">
+    <hr class="rule-ultra">
+</div>
+
+<!-- Specs -->
+<section id="specs" class="section-mono">
+    <div class="container-mono">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem;">
+            <div class="deco-square"></div>
+            <span class="label-mono">Thông số kỹ thuật</span>
+        </div>
+
+        <div class="grid-responsive-2" style="gap: 0;">
+            <table class="spec-table">
+                <tr><td>Động cơ</td><td style="font-weight: 500;">2.0L I4 Turbocharged</td></tr>
+                <tr><td>Công suất</td><td style="font-weight: 500;">255 mã lực</td></tr>
+                <tr><td>Mô-men xoắn</td><td style="font-weight: 500;">400 Nm</td></tr>
+                <tr><td>Tăng tốc 0-100 km/h</td><td style="font-weight: 500;">5.9 giây</td></tr>
+                <tr><td>Tốc độ tối đa</td><td style="font-weight: 500;">250 km/h</td></tr>
+            </table>
+            <table class="spec-table">
+                <tr><td>Hộp số</td><td style="font-weight: 500;">9G-TRONIC 9 cấp</td></tr>
+                <tr><td>Dẫn động</td><td style="font-weight: 500;">RWD / 4MATIC</td></tr>
+                <tr><td>Tiêu thụ nhiên liệu</td><td style="

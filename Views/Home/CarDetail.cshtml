@@ -1,0 +1,181 @@
+@{
+    ViewData["Title"] = "Chi tiết xe";
+    var carId = ViewData["CarId"]?.ToString() ?? "c300";
+
+    var cars = new Dictionary<string, object>
+    {
+        ["c300"] = new {
+            Name = "C 300",
+            Category = "Sedan hạng sang",
+            Tagline = "Sang trọng đương đại, hiệu suất tinh tế",
+            Description = "Mercedes-Benz C 300 là biểu tượng của phân khúc sedan hạng sang cỡ trung. Với thiết kế thanh lịch, công nghệ tiên tiến và hiệu suất vượt trội, C 300 mang đến trải nghiệm lái hoàn hảo cho những ngườiyêu thích sự tinh tế.",
+            Image = "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&q=80",
+            Gallery = new[] {
+                "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80",
+                "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&q=80",
+                "https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80",
+                "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80"
+            },
+            Specs = new (string Label, string Value)[] {
+                ("Động cơ", "2.0L I4 Turbocharged"),
+                ("Công suất", "255 mã lực"),
+                ("Mô-men xoắn", "400 Nm"),
+                ("Tăng tốc 0-100", "5.9 giây"),
+                ("Tốc độ tối đa", "250 km/h"),
+                ("Hộp số", "9G-TRONIC 9 cấp"),
+                ("Dẫn động", "RWD / 4MATIC"),
+                ("Tiêu thụ nhiên liệu", "7.2 L/100km"),
+                ("Kích thước", "4.751 x 1.820 x 1.437 mm"),
+                ("Trọng lượng", "1.635 kg")
+            },
+            Price = "1.899.000.000"
+        },
+        ["amg"] = new {
+            Name = "AMG GT",
+            Category = "Hiệu suất cao",
+            Tagline = "Tinh hoa đường đua, thiết kế táo bạo",
+            Description = "Mercedes-AMG GT là minh chứng cho triết lý 'One Man, One Engine'. Mỗi chiếc AMG GT được lắp ráp bởi một kỹ sư duy nhất, đảm bảo chất lượng và hiệu suất tối đa. Đây là chiếc xe dành cho những ai khao khát tốc độ và sự khác biệt.",
+            Image = "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&q=80",
+            Gallery = new[] {
+                "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80",
+                "https://images.unsplash.com/photo-1503376763036-066120622c74?w=600&q=80",
+                "https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80",
+                "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80"
+            },
+            Specs = new (string Label, string Value)[] {
+                ("Động cơ", "4.0L V8 Biturbo"),
+                ("Công suất", "577 mã lực"),
+                ("Mô-men xoắn", "800 Nm"),
+                ("Tăng tốc 0-100", "3.2 giây"),
+                ("Tốc độ tối đa", "315 km/h"),
+                ("Hộp số", "AMG SPEEDSHIFT DCT 7 cấp"),
+                ("Dẫn động", "AMG 4MATIC+"),
+                ("Tiêu thụ nhiên liệu", "12.5 L/100km"),
+                ("Kích thước", "4.728 x 1.984 x 1.354 mm"),
+                ("Trọng lượng", "1.620 kg")
+            },
+            Price = "11.500.000.000"
+        },
+        ["maybach"] = new {
+            Name = "Maybach S-Class",
+            Category = "Siêu sang",
+            Tagline = "Đỉnh cao xa xỉ, không gian riêng tư tuyệt đối",
+            Description = "Mercedes-Maybach S-Class là đỉnh cao của sự sang trọng ô tô. Với khoang cabin rộng rãi, vật liệu cao cấp nhất và công nghệ tiên tiến bậc nhất, Maybach S-Class mang đến trải nghiệm di chuyển hoàn hảo cho chủ nhân.",
+            Image = "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=1200&q=80",
+            Gallery = new[] {
+                "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=600&q=80",
+                "https://images.unsplash.com/photo-1563720223185-11003d516935?w=600&q=80",
+                "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80",
+                "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80"
+            },
+            Specs = new (string Label, string Value)[] {
+                ("Động cơ", "6.0L V12 Biturbo"),
+                ("Công suất", "621 mã lực"),
+                ("Mô-men xoắn", "1.000 Nm"),
+                ("Tăng tốc 0-100", "4.5 giây"),
+                ("Tốc độ tối đa", "250 km/h"),
+                ("Hộp số", "9G-TRONIC 9 cấp"),
+                ("Dẫn động", "4MATIC+"),
+                ("Tiêu thụ nhiên liệu", "14.2 L/100km"),
+                ("Kích thước", "5.469 x 1.921 x 1.510 mm"),
+                ("Trọng lượng", "2.350 kg")
+            },
+            Price = "18.900.000.000"
+        }
+    };
+
+    dynamic car = cars.ContainsKey(carId) ? cars[carId] : cars["c300"];
+}
+
+<!-- Hero Split Layout -->
+<div class="split-layout">
+    <!-- Left: Image -->
+    <div style="position: relative; overflow: hidden; background-color: var(--muted);">
+        <img src="@car.Image"
+             alt="Mercedes-Benz @car.Name"
+             class="img-reveal revealed"
+             style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%); border: none;">
+        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 3rem; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+            <span class="label-mono" style="color: rgba(255,255,255,0.7); display: block; margin-bottom: 0.5rem;">@car.Category</span>
+            <h1 class="font-display text-6xl tracking-tight" style="color: white;">@car.Name</h1>
+        </div>
+    </div>
+
+    <!-- Right: Info -->
+    <div style="padding: 4rem; display: flex; flex-direction: column; justify-content: center; background-color: var(--background);">
+        <div class="animate-fade-in-up">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 2rem;">
+                <div class="deco-square"></div>
+                <span class="label-mono">Thông số kỹ thuật</span>
+            </div>
+
+            <h2 class="font-display text-3xl tracking-tight" style="margin-bottom: 1rem;">@car.Tagline</h2>
+            <p style="font-size: 1rem; line-height: 1.625; color: var(--muted-foreground); margin-bottom: 2.5rem;">
+                @car.Description
+            </p>
+
+            <div style="margin-bottom: 2.5rem;">
+                <span class="label-mono" style="display: block; margin-bottom: 0.5rem;">Giá từ</span>
+                <span class="font-display text-4xl tracking-tight">@car.Price VNĐ</span>
+            </div>
+
+            <div style="display: flex; gap: 1rem; margin-bottom: 3rem;">
+                <a href="#" class="btn-mono">Đặt lịch lái thử →</a>
+                <a href="#" class="btn-mono-outline">Báo giá</a>
+            </div>
+
+            <hr class="rule-thick" style="margin-bottom: 2rem;">
+
+            <!-- Specs Table -->
+            <table class="spec-table">
+                @foreach (var spec in car.Specs)
+                {
+                    <tr>
+                        <td>@spec.Label</td>
+                        <td style="font-weight: 500;">@spec.Value</td>
+                    </tr>
+                }
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Gallery Section -->
+<section class="section-mono">
+    <div class="container-mono">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem;">
+            <div class="deco-square"></div>
+            <span class="label-mono">Thư viện hình ảnh</span>
+        </div>
+
+        <div class="gallery-grid">
+            @foreach (var img in car.Gallery)
+            {
+                <div class="reveal-scale">
+                    <img src="@img" alt="@car.Name" style="width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border: 1px solid var(--foreground); filter: grayscale(100%); transition: filter 0.5s ease, transform 0.5s ease;">
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="bg-radial-cta">
+    <div class="container-mono section-mono" style="position: relative; z-index: 1; text-align: center;">
+        <h2 class="font-display text-5xl tracking-tight" style="margin-bottom: 1.5rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+            Trải nghiệm @car.Name
+        </h2>
+        <p class="text-lg" style="color: rgba(255,255,255,0.7); max-width: 520px; margin: 0 auto 2.5rem; line-height: 1.625;">
+            Đặt lịch lái thử ngay hôm nay và cảm nhận sự khác biệt của Mercedes-Benz.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="#" class="btn-mono" style="background-color: var(--background); color: var(--foreground);">
+                Đặt lịch lái thử →
+            </a>
+            <a href="/" class="btn-mono-outline" style="border-color: var(--background); color: var(--background);">
+                ← Quay lại trang chủ
+            </a>
+        </div>
+    </div>
+</section>
+

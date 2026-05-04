@@ -1,0 +1,91 @@
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<div class="auth-layout">
+    <!-- Visual Side -->
+    <div class="auth-visual">
+        <div style="position: relative; z-index: 1;">
+            <div class="deco-square" style="border-color: var(--background); margin-bottom: 2rem;"></div>
+            <h2 class="font-display text-5xl tracking-tight" style="margin-bottom: 1.5rem; max-width: 400px;">
+                Gia nhập cộng đồng
+            </h2>
+            <p style="font-size: 1.125rem; line-height: 1.625; opacity: 0.7; max-width: 360px;">
+                Tạo tài khoản để nhận thông tin mới nhất về các mẫu xe và ưu đãi đặc biệt.
+            </p>
+        </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="auth-form">
+        <div class="animate-fade-in-up">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 3rem;">
+                <div class="deco-square"></div>
+                <span class="label-mono">Đăng ký</span>
+            </div>
+
+            <h1 class="font-display text-4xl tracking-tight" style="margin-bottom: 0.5rem;">Đăng ký</h1>
+            <p style="color: var(--muted-foreground); margin-bottom: 3rem; font-size: 0.875rem;">
+                Đã có tài khoản? <a href="/Home/Login" class="link-underline-smooth" style="font-weight: 500;">Đăng nhập</a>
+            </p>
+
+            <form method="post" action="#">
+                <div class="grid-responsive-2" style="gap: 1rem;">
+                    <div class="form-group-mono">
+                        <input type="text" id="firstname" name="firstname" class="input-mono" placeholder=" " required>
+                        <label for="firstname">Họ</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group-mono">
+                        <input type="text" id="lastname" name="lastname" class="input-mono" placeholder=" " required>
+                        <label for="lastname">Tên</label>
+                        <div class="input-line"></div>
+                    </div>
+                </div>
+
+                <div class="form-group-mono">
+                    <input type="email" id="email" name="email" class="input-mono" placeholder=" " required>
+                    <label for="email">Email</label>
+                    <div class="input-line"></div>
+                </div>
+
+                <div class="form-group-mono">
+                    <input type="tel" id="phone" name="phone" class="input-mono" placeholder=" " required>
+                    <label for="phone">Số điện thoại</label>
+                    <div class="input-line"></div>
+                </div>
+
+                <div class="form-group-mono">
+                    <input type="password" id="password" name="password" class="input-mono" placeholder=" " required>
+                    <label for="password">Mật khẩu</label>
+                    <div class="input-line"></div>
+                </div>
+
+                <div class="form-group-mono">
+                    <input type="password" id="confirmPassword" name="confirmPassword" class="input-mono" placeholder=" " required>
+                    <label for="confirmPassword">Xác nhận mật khẩu</label>
+                    <div class="input-line"></div>
+                </div>
+
+                <label style="display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.875rem; margin-bottom: 2.5rem; cursor: pointer;">
+                    <input type="checkbox" style="width: 16px; height: 16px; margin-top: 2px; accent-color: var(--foreground);" required>
+                    <span>Tôi đồng ý với <a href="#" class="link-underline-smooth">Điều khoản dịch vụ</a> và <a href="#" class="link-underline-smooth">Chính sách bảo mật</a></span>
+                </label>
+
+                <button type="submit" class="btn-mono" style="width: 100%; margin-bottom: 2rem;">
+                    Tạo tài khoản →
+                </button>
+
+                <div style="text-align: center;">
+                    <span class="label-mono" style="display: block; margin-bottom: 1rem;">Hoặc đăng ký với</span>
+                    <div style="display: flex; gap: 0.75rem; justify-content: center;">
+                        <a href="#" class="social-icon-mono" aria-label="Google"><i class="bi bi-google" style="font-size: 0.875rem;"></i></a>
+                        <a href="#" class="social-icon-mono" aria-label="Facebook"><i class="bi bi-facebook" style="font-size: 0.875rem;"></i></a>
+                        <a href="#" class="social-icon-mono" aria-label="Apple"><i class="bi bi-apple" style="font-size: 0.875rem;"></i></a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
